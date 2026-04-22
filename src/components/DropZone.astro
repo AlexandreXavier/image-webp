@@ -1,0 +1,38 @@
+---
+---
+
+<div
+  id="dropzone"
+  class="flex flex-col items-center justify-center gap-3 rounded-lg border-2 border-dashed border-border bg-card/40 p-10 text-center transition-colors hover:bg-card/60"
+>
+  <svg
+    xmlns="http://www.w3.org/2000/svg"
+    width="40"
+    height="40"
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    stroke-width="1.5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    class="opacity-70"
+  >
+    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+    <polyline points="17 8 12 3 7 8"></polyline>
+    <line x1="12" y1="3" x2="12" y2="15"></line>
+  </svg>
+  <p class="text-base/relaxed">
+    Drag &amp; drop images here
+  </p>
+  <p class="text-sm opacity-60">PNG, JPG, GIF, BMP, WebP · max 5&nbsp;MB each</p>
+  <label class="btn btn-primary cursor-pointer">
+    <input
+      id="file-input"
+      type="file"
+      multiple
+      accept="image/png,image/jpeg,image/gif,image/bmp,image/webp"
+      class="hidden"
+    />
+    Choose files
+  </label>
+</div>

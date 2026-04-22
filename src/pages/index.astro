@@ -1,0 +1,38 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import ThemeToggle from "../components/ThemeToggle.astro";
+import DropZone from "../components/DropZone.astro";
+import Footer from "../components/Footer.astro";
+---
+
+<BaseLayout>
+  <main class="mx-auto flex w-full max-w-3xl flex-1 flex-col gap-8 px-4 py-10 sm:px-6">
+    <header class="flex items-center justify-between gap-4">
+      <div>
+        <h1 class="text-2xl font-semibold tracking-tight">WebP Converter</h1>
+        <p class="mt-1 text-sm opacity-70">
+          Convert images to WebP in your browser. Files never leave your device.
+        </p>
+      </div>
+      <ThemeToggle />
+    </header>
+
+    <DropZone />
+
+    <section class="flex flex-col gap-3">
+      <div id="bulk-actions" class="hidden flex items-center justify-end gap-2">
+        <button id="clear-list" type="button" class="btn">Clear</button>
+        <button id="download-zip" type="button" class="btn btn-primary" disabled>
+          Download all (.zip)
+        </button>
+      </div>
+      <ul id="file-list" class="flex flex-col gap-2"></ul>
+    </section>
+  </main>
+
+  <Footer />
+
+  <script>
+    import "../scripts/converter.ts";
+  </script>
+</BaseLayout>
